@@ -17,7 +17,7 @@ const WhatsAppButton = () => {
       href={whatsappUrl} 
       target="_blank"
       rel="noopener noreferrer"
-      className="fixed bottom-6 right-6 z-50 bg-[#25D366] p-4 rounded-full shadow-lg cursor-pointer hover:scale-110 transition-transform flex items-center justify-center"
+      className="fixed bottom-24 right-6 z-50 bg-[#25D366] p-4 rounded-full shadow-lg cursor-pointer hover:scale-110 transition-transform flex items-center justify-center"
       aria-label="Contact us on WhatsApp"
     >
       <svg className="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">

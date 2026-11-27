@@ -25,6 +25,9 @@ const ServiceClarity = () => {
             <span className="bg-[#e8ece4] text-[#4a5f46] text-xs font-medium px-4 py-2 rounded-full">Evidence-Based</span>
             <span className="bg-[#e8ece4] text-[#4a5f46] text-xs font-medium px-4 py-2 rounded-full">Safe Space</span>
           </div>
+          <button onClick={() => document.getElementById('schedule-session')?.scrollIntoView({ behavior: 'smooth' })} className="mt-4 bg-[#1a1a1a] text-white px-8 py-3 rounded-lg font-medium hover:bg-[#333333] transition-colors">
+            SECURE YOUR SPOT
+          </button>
         </div>
         <div className="flex-1 w-full">
           <img src={asset('service-clarity-hero.jpg')} alt="Therapy room armchair" className="w-full h-[450px] object-cover rounded-3xl shadow-lg" />

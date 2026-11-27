@@ -21,6 +21,9 @@ const ServiceInsight = () => {
             <span className="text-[#555555] text-sm pb-1">/ per {svc.minutes} min session</span>
           </div>
           <p className="text-sm text-[#555555]"><span className="font-semibold text-[#3a5a40]">Best for:</span> {svc.bestFor}</p>
+          <button onClick={() => document.getElementById('schedule-session')?.scrollIntoView({ behavior: 'smooth' })} className="mt-4 bg-[#1a1a1a] text-white px-8 py-3 rounded-lg font-medium hover:bg-[#333333] transition-colors">
+            SECURE YOUR SPOT
+          </button>
         </div>
         <div className="flex-1 w-full">
           <img src={asset('service-insight-hero.jpg')} alt="Therapy room dark armchair" className="w-full h-[450px] object-cover rounded-3xl shadow-lg" />
